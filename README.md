@@ -1,55 +1,52 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Amirhossein Safaei — Networking & Software Engineering"/>
+  <img src="assets/banner.svg" width="100%" alt="Amirhossein Safaei — Networking & Software"/>
 </p>
 
 <div align="center">
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&pause=1200&color=2DD4BF&center=true&vCenter=true&random=false&width=580&lines=Computer+Networking+%26+Systems;Software+Engineering+Student;Network+Diagnostics+%26+Tools+Builder" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&pause=1200&color=2DD4BF&center=true&vCenter=true&random=false&width=580&lines=Computer+Network+%26+Software+Student;Networking+%26+LAN+Fundamentals;Learning+Python+%26+Linux" alt="Typing SVG" />
 </a>
 
 <br/>
 
-**Computer Networking & Software Engineering Student — Mashhad, Iran**  
-Building network diagnostic tools, LAN management utilities, and reliable software systems.
+**Computer Network & Software Student — Mashhad, Iran**  
+Focused on networking fundamentals, hands-on troubleshooting, and building strong foundations in Python and Linux.
 
 </div>
 
 ---
 
-### Focus & Technical Stack
+### Focus & Currently Learning
 
-* **Networking & Systems:** TCP/IP, Routing Diagnostics, DHCP/LAN Administration, Linux Environments, Proxy & Tunneling Setups
-* **Software Engineering:** Python, C# (.NET / WPF), JavaScript, PHP, Git Workflows, Clean Systems & Web Architecture
+* **Hands-On Focus:** Local network configuration (LAN, DHCP, router administration), connectivity diagnostics, hardware & system troubleshooting, and Git workflows
+* **Currently Learning:** Python fundamentals, Linux basics, TCP/IP & routing concepts, and core algorithms
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/C%23%20%2F%20.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="C# and .NET"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP"/>
+  <img src="https://img.shields.io/badge/Networking-0EA5E9?style=for-the-badge&logo=cisco&logoColor=white" alt="Networking"/>
+  <img src="https://img.shields.io/badge/Python%20(Learning)-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Learning Python"/>
+  <img src="https://img.shields.io/badge/Linux%20(Learning)-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Learning Linux"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
 </p>
 
 ---
 
-### Featured Projects
+### Personal & Student Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**Iran NetPulse — Network Diagnostic Tool** *(In Progress / Preparing Release)*  
-Automated network diagnostics and routing telemetry utility in Python for measuring latency, path health, and connectivity stability.  
-`Python` `Networking` `Diagnostics` `Telemetry`
+**Iran NetPulse** *(In Progress)*  
+A personal network diagnostic utility designed to test connectivity, latency, and routing behavior.  
+`Networking` `Diagnostics` `Python`
 
 </td>
 <td width="50%" valign="top">
 
-**HomeNetCommander** *(Private / Hardware-Specific)*  
-Custom C#/WPF desktop utility built to automate static DHCP bindings, local router configuration, and LAN management for specific modem hardware.  
-`C#` `WPF` `DHCP` `LAN Administration`
+**HomeNetCommander** *(Private / Personal Tool)*  
+A custom desktop utility built for personal router/modem management, static DHCP configuration, and local LAN administration.  
+`LAN Administration` `DHCP` `Desktop Utility`
 
 </td>
 </tr>
@@ -57,8 +54,8 @@ Custom C#/WPF desktop utility built to automate static DHCP bindings, local rout
 <td colspan="2" valign="top">
 
 **[Harmonia](https://github.com/Amirhossein41148/Harmonia)**  
-Lightweight, zero-framework single-file PHP & JavaScript audio web application featuring PWA capabilities and Media Session API integration.  
-`PHP` `JavaScript` `PWA` `Media Session API`
+A lightweight personal audio web player project built with a single-file structure and PWA support.  
+`Web` `PWA` `Personal Project`
 
 </td>
 </tr>
@@ -75,7 +72,7 @@ Lightweight, zero-framework single-file PHP & JavaScript audio web application f
 ---
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-URL/">
+  <a href="[https://www.linkedin.com/in/amirhossein-safaei-dev]">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn"/>
   </a>
   &nbsp;
