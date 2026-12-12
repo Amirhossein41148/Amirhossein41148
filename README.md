@@ -1,90 +1,87 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Amirhossein Safaei — Premedo"/>
+  <img src="assets/banner.svg" width="100%" alt="Amirhossein Safaei — Networking & Software Engineering"/>
 </p>
 
 <div align="center">
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=8B5CF6&center=true&vCenter=true&random=false&width=500&lines=Full-Stack+Web+Developer;3D+%2F+WebGL+Explorer;Open+Source+Builder" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&pause=1200&color=2DD4BF&center=true&vCenter=true&random=false&width=580&lines=Computer+Networking+%26+Systems;Software+Engineering+Student;Network+Diagnostics+%26+Tools+Builder" alt="Typing SVG" />
 </a>
 
 <br/>
 
-**17 y/o developer from Mashhad, Iran** 🇮🇷  
-Building things that live in the browser — from music players to 3D cities.
+**Computer Networking & Software Engineering Student — Mashhad, Iran**  
+Building network diagnostic tools, LAN management utilities, and reliable software systems.
 
 </div>
 
 ---
 
-### 🔧 Stack
+### Focus & Technical Stack
+
+* **Networking & Systems:** TCP/IP, Routing Diagnostics, DHCP/LAN Administration, Linux Environments, Proxy & Tunneling Setups
+* **Software Engineering:** Python, C# (.NET / WPF), JavaScript, PHP, Git Workflows, Clean Systems & Web Architecture
 
 <p align="center">
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=three.js&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/C%23%20%2F%20.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="C# and .NET"/>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
 </p>
 
 ---
 
-### 📌 Featured
+### Featured Projects
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-**🎵 [Harmonia](https://github.com/Amirhossein41148/Harmonia)**  
-A self-contained PHP music player — zero frameworks, clean UI, full-featured.  
-`PHP` `PWA` `Media Session`
+**Iran NetPulse — Network Diagnostic Tool** *(Open-Sourcing Soon)*  
+Automated network diagnostics and routing telemetry utility in Python for measuring latency, path health, and connectivity stability.  
+`Python` `Networking` `Diagnostics` `Telemetry`
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-**🌆 [3D Portfolio](https://amirhossein41148.github.io/amirhossein-portfolio/)**  
-Walk through a cyberpunk city — built with plain Three.js, no React.  
-`JavaScript` `Three.js` `WebGL`
+**HomeNetCommander** *(Open-Sourcing Soon)*  
+Desktop network administration utility built with C#/WPF for managing static DHCP bindings, router configurations, and local LAN provisioning.  
+`C#` `WPF` `DHCP` `LAN Administration`
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+**[Harmonia](https://github.com/Amirhossein41148/Harmonia)**  
+Lightweight, zero-framework single-file PHP & JavaScript audio web application featuring PWA capabilities and Media Session API integration.  
+`PHP` `JavaScript` `PWA` `Media Session API`
 
 </td>
 </tr>
 </table>
 
----
-
-### 📈 Stats
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Amirhossein41148&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12&count_private=true" />
-  <img width="49%" src="https://streak-stats.demolab.com?user=Amirhossein41148&theme=tokyonight&hide_border=true&border_radius=12" />
-</p>
-
-<p align="center">
-  <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Amirhossein41148&layout=compact&theme=tokyonight&hide_border=true&border_radius=12" />
-</p>
+<!-- نکته: هر زمان دو ریپوی اول را Public کردید، عبارت (Open-Sourcing Soon) را حذف کنید و اسم پروژه را به شکل [Project Name](https://github.com/Amirhossein41148/REPO-NAME) لینک دهید -->
 
 ---
 
-### 📊 Activity
+### Contribution Activity
 
 <p align="center">
-  <img src="assets/contrib.svg" alt="Activity"/>
+  <img src="assets/contrib.svg" alt="Contribution Activity"/>
 </p>
 
 ---
 
 <p align="center">
-  <img src="https://hits.sh/github.com/Amirhossein41148.svg?style=for-the-badge&color=8b5cf6&label=PROFILE+VIEWS" alt="profile views"/>
-  &nbsp;
-  <a href="mailto:amirhosseinsafaeiog@gmail.com">
-    <img src="https://img.shields.io/badge/Email-amirhosseinsafaeiog%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="email"/>
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-URL/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn"/>
   </a>
   &nbsp;
-  <a href="https://amirhossein41148.github.io/amirhossein-portfolio/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="portfolio"/>
+  <a href="mailto:amirhosseinsafaeiog@gmail.com">
+    <img src="https://img.shields.io/badge/Email-amirhosseinsafaeiog%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
 </p>
