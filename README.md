@@ -72,7 +72,7 @@ A lightweight personal audio web player project built with a single-file structu
 ---
 
 <p align="center">
-  <a href="[https://www.linkedin.com/in/amirhossein-safaei-dev]">
+  <a href="https://www.linkedin.com/in/amirhossein-safaei-dev/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn"/>
   </a>
   &nbsp;
