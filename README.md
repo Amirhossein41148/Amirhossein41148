@@ -64,6 +64,8 @@ Lightweight, zero-framework single-file PHP & JavaScript audio web application f
 </tr>
 </table>
 
+---
+
 ### Contribution Activity
 
 <p align="center">
