@@ -40,15 +40,15 @@ Building network diagnostic tools, LAN management utilities, and reliable softwa
 <tr>
 <td width="50%" valign="top">
 
-**Iran NetPulse — Network Diagnostic Tool** *(Open-Sourcing Soon)*  
+**Iran NetPulse — Network Diagnostic Tool** *(In Progress / Preparing Release)*  
 Automated network diagnostics and routing telemetry utility in Python for measuring latency, path health, and connectivity stability.  
 `Python` `Networking` `Diagnostics` `Telemetry`
 
 </td>
 <td width="50%" valign="top">
 
-**HomeNetCommander** *(Open-Sourcing Soon)*  
-Desktop network administration utility built with C#/WPF for managing static DHCP bindings, router configurations, and local LAN provisioning.  
+**HomeNetCommander** *(Private / Hardware-Specific)*  
+Custom C#/WPF desktop utility built to automate static DHCP bindings, local router configuration, and LAN management for specific modem hardware.  
 `C#` `WPF` `DHCP` `LAN Administration`
 
 </td>
@@ -63,10 +63,6 @@ Lightweight, zero-framework single-file PHP & JavaScript audio web application f
 </td>
 </tr>
 </table>
-
-<!-- نکته: هر زمان دو ریپوی اول را Public کردید، عبارت (Open-Sourcing Soon) را حذف کنید و اسم پروژه را به شکل [Project Name](https://github.com/Amirhossein41148/REPO-NAME) لینک دهید -->
-
----
 
 ### Contribution Activity
 
