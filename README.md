@@ -51,11 +51,18 @@ A custom desktop utility built for personal router/modem management, static DHCP
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 
 **[Harmonia](https://github.com/Amirhossein41148/Harmonia)**  
 A lightweight personal audio web player project built with a single-file structure and PWA support.  
 `Web` `PWA` `Personal Project`
+
+</td>
+<td width="50%" valign="top">
+
+**[Virtual Network Simulator](https://github.com/Amirhossein41148/virtual-network-simulator)** ([Live Demo](https://amirhossein41148.github.io/virtual-network-simulator/))  
+Interactive VMware & Hyper-V virtual networking simulator covering Bridged/External, NAT/Default, Host-Only/Internal, and LAN Segment/Private modes with live packet-flow testing.  
+`Networking` `VMware` `Hyper-V` `EN / FA`
 
 </td>
 </tr>
@@ -72,6 +79,10 @@ A lightweight personal audio web player project built with a single-file structu
 ---
 
 <p align="center">
+  <a href="https://premedo.github.io/">
+    <img src="https://img.shields.io/badge/Portfolio-premedo.github.io-14B8A6?style=for-the-badge" alt="Portfolio"/>
+  </a>
+  &nbsp;
   <a href="https://www.linkedin.com/in/amirhossein-safaei-dev/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn"/>
   </a>
